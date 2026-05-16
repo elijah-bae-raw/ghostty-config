@@ -1,3 +1,6 @@
+# match nvim's Mofiqul/vscode.nvim colorscheme
+theme = vscode-nvim
+
 # make cmd + escape or ctrl + escape exit terminal mode
 keybind = ctrl+escape=text:\x1c\x0e
 keybind = super+escape=text:\x1c\x0e

@@ -1,0 +1,12 @@
+# make cmd + escape or ctrl + escape exit terminal mode
+keybind = ctrl+escape=text:\x1c\x0e
+keybind = super+escape=text:\x1c\x0e
+
+# make cmd + k clear
+keybind = super+k=text:\x0c
+
+# make cmd + shift + arrow navigate splits rather than macos text nav
+keybind = super+shift+left=goto_split:left
+keybind = super+shift+right=goto_split:right
+keybind = super+shift+up=goto_split:top
+keybind = super+shift+down=goto_split:bottom
